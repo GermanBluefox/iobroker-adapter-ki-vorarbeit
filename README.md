@@ -54,5 +54,4 @@ Fertiger Absatz zum Einfügen in jede KI: Abschnitt 10 in den Skill-Dateien.
 
 ---
 
-## Telegram-Kurztext (kopierbar)
 
