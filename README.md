@@ -56,13 +56,3 @@ Fertiger Absatz zum Einfügen in jede KI: Abschnitt 10 in den Skill-Dateien.
 
 ## Telegram-Kurztext (kopierbar)
 
-```
-Vorschlag: KI-Nutzer sollen *vor* dem ersten Adapter-Code suchen, ob es den Adapter schon gibt, und lieber mitmachen als neu bauen.
-
-Entwurf (Skill + GitHub-Templates, nicht offiziell):
-https://github.com/crunchip77/iobroker-adapter-ki-vorarbeit
-
-Priorität: 1) Skill/Prompt wo die KI startet  2) Creator-Suche vor dem Gerüst  3) Latest-PR ohne Duplikat-Check nicht „grün“  4) AdapterRequests als Claim.
-
-Grundlage: iobroker.dev + https://github.com/Jey-Cee/iobroker-ai-developer-guide
-```
