@@ -23,7 +23,7 @@ Model-Anbieter (OpenAI/Anthropic) = **zusätzlich**; Alltagshebel: Portal, Creat
 
 | Baustein | Stand in diesem Repo | Noch offen / Zielort |
 |----------|----------------------|----------------------|
-| KI-Skill lang (DE/EN) | vorhanden | bei Portal/Guide-Änderungen nachziehen |
+| KI-Skill lang (DE/EN) | vorhanden; inkl. `sources-dist.json` für echte Suche (Forum #86080, Bluefox) | bei Portal/Guide-Änderungen nachziehen; Creator-Links Docs + Portal |
 | [SKILL-KURZ.md](SKILL-KURZ.md) | vorhanden | — |
 | GitHub-Template-Entwürfe | unter `github/` | Merge durch Maintainer in AdapterRequests / ioBroker.repositories |
 | Creator: Suche vor Gerüst | Idee (README) | **create-adapter** / dev-portal: Datenquellen, UX, Pflichtfragen |

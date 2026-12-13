@@ -14,7 +14,7 @@ Fork eines **bestehenden** Adapters zum Mithelfen ist erwünscht.
 
 ## 1. Suchen (Pflicht)
 
-Adapterliste · npm (`iobroker.*`) · GitHub (`ioBroker.*`, Community-Org) · [AdapterRequests](https://github.com/ioBroker/AdapterRequests/issues) (offen + zu) · Forum [Entwicklung](https://forum.iobroker.net/category/8/entwicklung)
+Adapterliste · **maschinenlesbar:** `sources-dist.json` (https://raw.githubusercontent.com/ioBroker/ioBroker.repositories/master/sources-dist.json) · npm · GitHub · [AdapterRequests](https://github.com/ioBroker/AdapterRequests/issues) · Forum
 
 **Ausgabe vor dem ersten Code:**
 
@@ -29,7 +29,7 @@ Empfehlung: NUTZEN | MITMACHEN | NEU — weil:
 ## 2. Wenn NEU
 
 AdapterRequests: kommentieren „ich entwickle“, später Repo-Link. Sonst Request anlegen.  
-Gerüst **nur**: `npx @iobroker/create-adapter@latest` oder [Creator](https://www.iobroker.dev/create-adapter) — **nicht** Projekt von der KI erzeugen lassen, **nicht** fremde `package.json`/`io-package.json` kopieren.
+Gerüst **nur**: `npx @iobroker/create-adapter@latest` oder Creator-Web: https://adapter-creator.iobroker.in/ · https://www.iobroker.dev/create-adapter — **nicht** Projekt von der KI erzeugen lassen, **nicht** fremde `package.json`/`io-package.json` kopieren.
 
 ---
 

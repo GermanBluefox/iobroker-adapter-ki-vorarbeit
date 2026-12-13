@@ -5,7 +5,7 @@ Diesen Text als Systemprompt, Copilot-Instruction, AGENTS.md, Custom-GPT oder Pr
 **Live-Regeln gewinnen.** Widerspricht dieser Skill den Portalen, gilt die aktuelle Seite.
 
 - Developer Portal (Start): https://www.iobroker.dev/
-- Adapter Creator (Web): https://www.iobroker.dev/create-adapter
+- Adapter Creator (Web): https://adapter-creator.iobroker.in/ (Docs) · https://www.iobroker.dev/create-adapter (Portal)
 - Adapter Check (Portal, Login): https://www.iobroker.dev/adapter-check
 - Adapter Check (öffentlicher Helfer): https://adapter-check.iobroker.in/
 - Repo-Anforderungen + Coding-Practices: https://github.com/ioBroker/ioBroker.repositories/blob/master/README.md
@@ -33,7 +33,8 @@ Suchen mit **Gerätename, Hersteller, Protokoll, Cloud-Dienst und Synonymen**.
 
 | Wo | Wozu |
 |----|------|
-| Offizielle Adapterliste | https://www.iobroker.com/adapters |
+| Offizielle Adapterliste (UI) | https://www.iobroker.com/adapters |
+| Latest-Liste maschinenlesbar | https://raw.githubusercontent.com/ioBroker/ioBroker.repositories/master/sources-dist.json — Keys = Adapterkürzel; je Eintrag `meta`-URL auf `io-package.json` (Titel/Beschreibung) zum Abgleichen, nicht nur Trainingswissen |
 | npm | `iobroker.<name>` und Keywords auf https://www.npmjs.com/ |
 | GitHub | `ioBroker.<name>`, [ioBroker](https://github.com/ioBroker), [iobroker-community-adapters](https://github.com/iobroker-community-adapters) |
 | Adapter Requests | https://github.com/ioBroker/AdapterRequests/issues — offen **und** geschlossen |
@@ -87,7 +88,7 @@ Starters-Telegram (Portal): https://t.me/+gsX-e8k4mLtmZjZk
 npx @iobroker/create-adapter@latest
 ```
 
-oder Web: https://www.iobroker.dev/create-adapter  
+oder Web: https://adapter-creator.iobroker.in/ bzw. https://www.iobroker.dev/create-adapter  
 CLI: https://github.com/ioBroker/create-adapter  
 Template: https://github.com/ioBroker/ioBroker.template
 
