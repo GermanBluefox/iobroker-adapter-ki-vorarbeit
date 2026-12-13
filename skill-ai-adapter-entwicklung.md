@@ -2,6 +2,8 @@
 
 Diesen Text als Systemprompt, Copilot-Instruction, AGENTS.md, Custom-GPT oder Projektanweisung verwenden. **Nicht** an einen Editor oder Hersteller gebunden.
 
+**Im Repository (nicht nur Chat):** [AGENTS.md](AGENTS.md) — kompakte Anweisung für Assistenten/IDEs, die eine Projekt-`AGENTS.md` auswerten (`CLAUDE.md` o. Ä. je nach Tool). Ein Seite zum Kopieren: [SKILL-KURZ.md](SKILL-KURZ.md).
+
 **Live-Regeln gewinnen.** Widerspricht dieser Skill den Portalen, gilt die aktuelle Seite.
 
 - Developer Portal (Start): https://www.iobroker.dev/

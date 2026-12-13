@@ -2,6 +2,8 @@
 
 Use this text as a system prompt, Copilot instruction, AGENTS.md, custom GPT, or project instruction. It is **not** tied to one editor or vendor.
 
+**In this repository (not chat-only):** [AGENTS.md](AGENTS.md) — compact instructions for assistants/IDEs that read a project `AGENTS.md` (or `CLAUDE.md`, depending on the tool). One-page copy-paste: [SKILL-KURZ.md](SKILL-KURZ.md).
+
 **Live rules win.** If this skill disagrees with the portals below, follow the live page.
 
 - Developer portal (start here): https://www.iobroker.dev/
