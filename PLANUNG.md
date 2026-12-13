@@ -27,7 +27,7 @@ Model-Anbieter (OpenAI/Anthropic) = **zusätzlich**; Alltagshebel: Portal, Creat
 | [SKILL-KURZ.md](SKILL-KURZ.md) | vorhanden | — |
 | GitHub-Template-Entwürfe | unter `github/` | Merge durch Maintainer in AdapterRequests / ioBroker.repositories |
 | Creator: Suche vor Gerüst | Idee (README) | **create-adapter** / dev-portal: Datenquellen, UX, Pflichtfragen |
-| Creator: **AGENTS.md** / **CLAUDE.md** im Output | Forum-Konsens (#86080, OliverIO, Meister Mopper) | **create-adapter:** eine **zentrale, gepflegte** Varianten (SPOF), nicht jeder klaut sich Regeln zusammen; siehe auch [Copilot-Instructions-Vorlage](https://github.com/DrozmotiX/ioBroker-Copilot-Instructions) als Verwandtes |
+| Creator: **AGENTS.md** / **CLAUDE.md** im Output | **[AGENTS.md](AGENTS.md)** in diesem Repo (Vorlage); Forum #86080 | **create-adapter:** eine **zentrale, gepflegte** Variante (SPOF), nicht jeder klaut sich Regeln zusammen; siehe auch [Copilot-Instructions-Vorlage](https://github.com/DrozmotiX/ioBroker-Copilot-Instructions) |
 | Repochecker / Regel-Tests im Projekt | Skill: manuell + CI; `npx @iobroker/repochecker` | **create-adapter oder Adapter-Template:** Repochecker in `npm test` / CI **optional**, mit abschaltbaren Checks (z. B. noch kein GitHub-Remote, keine Actions, kein jsdelivr) — damit die KI lokal iterieren kann; Ausgaben sind für Auto-Fix nutzbar (OliverIO) |
 | Latest-PR: AdapterRequests + „kein Duplikat“ | Entwurf `github/PULL_REQUEST_TEMPLATE-latest-repo.md` | offizielles Template; **kein** automatisches Ablehnen von Duplikaten heute |
 | Liste „Adapter suchen Mitstreiter“ | — | optional: Verweis auf [community-adapters/info](https://github.com/iobroker-community-adapters/info) |
