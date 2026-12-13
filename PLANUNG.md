@@ -4,26 +4,50 @@
 
 PRs/Issues an `ioBroker/*`, `AdapterRequests`, `dev-portal`, `create-adapter` oder den AI-Guide übernimmt **wer zuständig ist**, wenn es soweit ist. Bis dahin: Diskussion und Entwürfe **hier** (Issues/PRs an diesem Repo oder direkt in den Dateien).
 
+**Forum:** [Bevor die KI einen Adapter baut](https://forum.iobroker.net/topic/86080/bevor-die-ki-einen-adapter-baut) — Rückmeldungen dort fließen in diese Planung ein.
+
+---
+
+## Leitlinie (von Anfang an)
+
+1. **KI / Prompt:** Regeln dort, wo viele starten → Skills + `SKILL-KURZ.md` (Ergänzung zum [AI-Guide](https://github.com/Jey-Cee/iobroker-ai-developer-guide), kein Ersatz).
+2. **Creator:** Wer über `npx @iobroker/create-adapter` / [iobroker.dev](https://www.iobroker.dev/create-adapter) startet, soll **Spuren im Repo** und **Regeln im Projekt** haben — nicht nur einen externen Forentext.
+3. **Prüfung:** Regelkonformität **automatisierbar** (Checker/Tests), nicht nur „lies die Doku“.
+4. **Latest:** Transparenz beim Antrag (gesucht? [AdapterRequests](https://github.com/ioBroker/AdapterRequests/issues)? kein blindes Parallel-Projekt) → Template-Entwürfe unter `github/`.
+
+Model-Anbieter (OpenAI/Anthropic) = **zusätzlich**; Alltagshebel: Portal, Creator, Aufnahmeprozess.
+
 ---
 
 ## Status der Bausteine
 
-| Baustein | Stand in diesem Repo | Noch offen (Planung) |
+| Baustein | Stand in diesem Repo | Noch offen / Zielort |
 |----------|----------------------|----------------------|
-| KI-Skill lang (DE/EN) | vorhanden | bei Bedarf nachziehen wenn Portal/Guide sich ändern |
+| KI-Skill lang (DE/EN) | vorhanden | bei Portal/Guide-Änderungen nachziehen |
 | [SKILL-KURZ.md](SKILL-KURZ.md) | vorhanden | — |
-| GitHub-Template-Entwürfe | unter `github/` | Merge-Entscheidung liegt bei Maintainern |
-| Creator: Suche vor Gerüst | nur Idee in README | Konzept ausarbeiten (welche Datenquellen, UX) |
-| Repochecker-Hinweis bei fehlendem AdapterRequests | nur Idee | nur wenn offiziell gewünscht |
-| Liste „Adapter suchen Mitstreiter“ | — | optional: Verweis auf community-adapters/info |
+| GitHub-Template-Entwürfe | unter `github/` | Merge durch Maintainer in AdapterRequests / ioBroker.repositories |
+| Creator: Suche vor Gerüst | Idee (README) | **create-adapter** / dev-portal: Datenquellen, UX, Pflichtfragen |
+| Creator: **AGENTS.md** / **CLAUDE.md** im Output | Forum-Konsens (#86080, OliverIO, Meister Mopper) | **create-adapter:** eine **zentrale, gepflegte** Varianten (SPOF), nicht jeder klaut sich Regeln zusammen; siehe auch [Copilot-Instructions-Vorlage](https://github.com/DrozmotiX/ioBroker-Copilot-Instructions) als Verwandtes |
+| Repochecker / Regel-Tests im Projekt | Skill: manuell + CI; `npx @iobroker/repochecker` | **create-adapter oder Adapter-Template:** Repochecker in `npm test` / CI **optional**, mit abschaltbaren Checks (z. B. noch kein GitHub-Remote, keine Actions, kein jsdelivr) — damit die KI lokal iterieren kann; Ausgaben sind für Auto-Fix nutzbar (OliverIO) |
+| Latest-PR: AdapterRequests + „kein Duplikat“ | Entwurf `github/PULL_REQUEST_TEMPLATE-latest-repo.md` | offizielles Template; **kein** automatisches Ablehnen von Duplikaten heute |
+| Liste „Adapter suchen Mitstreiter“ | — | optional: Verweis auf [community-adapters/info](https://github.com/iobroker-community-adapters/info) |
+
+---
+
+## Aus dem Forum verankert (Dez 2025)
+
+- **Hinweise allein** (Forum, isolierter Guide) greifen oft nicht — Einstieg ist der Chat.
+- **Primärer Hebel:** Regeln **mit** dem Creator ins Repo legen (`AGENTS.md` / `CLAUDE.md`).
+- **Sekundär:** Tests/Checker, mit denen die KI (und Menschen) sehen, ob es passt — bestehende Schema-/Package-Tests ausbauen, Repochecker feingranular einbinden.
+- **Dieses Repo:** Texte und Template-**Entwürfe**; Umsetzung in `ioBroker/create-adapter`, Portal, offizielle Templates.
 
 ---
 
 ## Nächste sinnvolle Schritte **nur in diesem Repo**
 
-- Entwürfe schärfen, wenn sich jemand meldet (Issue hier).
-- `SKILL-KURZ` und lange Skills synchron halten.
-- Beispiele unter `beispiele/` (optional): 1–2 anonyme „Suche → mitmachen“-Fälle.
+- `SKILL-KURZ` und lange Skills an Leitlinie halten (Creator-AGENTS als Ziel benennen, wenn umgesetzt).
+- Optional: `beispiele/` mit 1–2 anonymen „Suche → mitmachen“-Fällen.
+- Forum #86080 weiter nur lesen; keine offiziellen PRs von hier.
 
 ---
 
