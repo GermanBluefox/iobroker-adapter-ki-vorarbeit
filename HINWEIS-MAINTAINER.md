@@ -17,11 +17,15 @@ Diese Dateien sind **Vorschläge**. Sie ersetzen keine Live-Doku. Bei Widerspruc
 | `github/PULL_REQUEST_TEMPLATE-latest-repo.md` | Ersatz oder Merge in `ioBroker/ioBroker.repositories` `.github/PULL_REQUEST_TEMPLATE/latest-repo.md` |
 | `github/PULL_REQUEST_TEMPLATE-stable-repo.md` | optional, kleiner Nachzug für Stable |
 
-## Einbau (Vorschlag)
+## Einbau (Vorschlag — nur wenn Verantwortliche es wollen)
 
-- Skill: oben auf [iobroker.dev](https://www.iobroker.dev/), im [AI Developer Guide](https://github.com/Jey-Cee/iobroker-ai-developer-guide) und als erster Absatz der Adapter-Docs („Von der Idee zum Adapter“).
-- Templates: bestehende Checklisten **behalten**, Blöcke „Existing adapters / AdapterRequests“ **ergänzen**.
-- Tools: Cursor, Copilot, ChatGPT, Claude, Gemini — **kein** herstellerspezifisches Setup.
+Dieses Repo ist **Planungs-Anlaufstelle**; offizielle PRs/Issues starten die Maintainer selbst.
+
+Mögliche Ziele später:
+
+- Skill/Kurzskill: [iobroker.dev](https://www.iobroker.dev/), [AI Developer Guide](https://github.com/Jey-Cee/iobroker-ai-developer-guide), Adapter-Docs
+- Templates: bestehende Checklisten **behalten**, Blöcke „Existing adapters / AdapterRequests“ **ergänzen**
+- Tools: beliebige KI — **kein** herstellerspezifisches Setup
 
 ## Absicht
 
