@@ -14,7 +14,7 @@ Ziel: Nutzer und KI **erreichen, bevor** Code und der Antrag auf die offizielle 
 
 | Wer | Datei |
 |-----|--------|
-| Cursor / Agent im Repo | **[AGENTS.md](AGENTS.md)** |
+| Agent-Anweisung im Repo | **[AGENTS.md](AGENTS.md)** |
 | KI-Prompt (eine Seite) | **[SKILL-KURZ.md](SKILL-KURZ.md)** |
 | Vollständiger Skill | [skill-ai-adapter-entwicklung.md](skill-ai-adapter-entwicklung.md) (DE) · [skill-ai-adapter-development.md](skill-ai-adapter-development.md) (EN) |
 

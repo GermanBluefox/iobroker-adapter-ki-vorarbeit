@@ -1,4 +1,4 @@
-# AGENTS.md — ioBroker-Adapterbau (Cursor & Copilot)
+# AGENTS.md — ioBroker-Adapterbau
 
 > Kompakte Agent-Anweisung für dieses Planungs-Repo und für `ioBroker.*`-Projekte.  
 > Ergänzt [SKILL-KURZ.md](SKILL-KURZ.md) und die langen Skills — ersetzt sie nicht. Bei Widerspruch: **live** [iobroker.dev](https://www.iobroker.dev/), [Repositories-README](https://github.com/ioBroker/ioBroker.repositories/blob/master/README.md), [AI-Guide](https://github.com/Jey-Cee/iobroker-ai-developer-guide).

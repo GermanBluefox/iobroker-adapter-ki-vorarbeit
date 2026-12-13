@@ -1,7 +1,7 @@
 # ioBroker-Adapter — KI in einer Seite (Deutsch)
 
 **Zum Kopieren in ChatGPT, Claude, Copilot, …**  
-**Cursor:** Dieses Repo als Workspace öffnen → **[AGENTS.md](AGENTS.md)** (Agent-Anweisung, gleicher Inhalt kompakter als Skill).  
+**Im Repository (nicht nur Chat):** [AGENTS.md](AGENTS.md) — kompakte Anweisung für Assistenten/IDEs, die eine Projekt-`AGENTS.md` auswerten (`CLAUDE.md` o. Ä. je nach Tool).  
 Ausführlich: [skill-ai-adapter-entwicklung.md](skill-ai-adapter-entwicklung.md) · Offiziell: [iobroker.dev](https://www.iobroker.dev/) · [AI-Guide](https://github.com/Jey-Cee/iobroker-ai-developer-guide)
 
 ---
