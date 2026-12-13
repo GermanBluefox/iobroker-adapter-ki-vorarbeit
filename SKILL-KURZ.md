@@ -29,7 +29,7 @@ Empfehlung: NUTZEN | MITMACHEN | NEU — weil:
 ## 2. Wenn NEU
 
 AdapterRequests: kommentieren „ich entwickle“, später Repo-Link. Sonst Request anlegen.  
-Gerüst **nur**: `npx @iobroker/create-adapter@latest` oder https://adapter-creator.iobroker.in/ — **nicht** Projekt von der KI erzeugen lassen, **nicht** fremde `package.json`/`io-package.json` kopieren.
+Gerüst **nur**: `npx @iobroker/create-adapter@latest` oder Web: https://adapter-creator.iobroker.in/ · https://www.iobroker.dev/create-adapter (Portal manchmal down → andere URL) — **nicht** Projekt von der KI erzeugen lassen, **nicht** fremde `package.json`/`io-package.json` kopieren.
 
 ---
 
@@ -59,7 +59,7 @@ Du hilfst bei einem ioBroker-Adapter. Maßgeblich: https://www.iobroker.dev/ und
 
 VOR allen Adapter-Dateien: Adapterliste, npm, GitHub ioBroker.*, AdapterRequests und Forum durchsuchen. Kurz ausgeben: NUTZEN, MITMACHEN am bestehenden Repo, oder NEU — mit Begründung. Fork zum Mithelfen ist ok; kein zweites Repo für dasselbe Gerät ohne Suche.
 
-Nur bei NEU: AdapterRequests beanspruchen, dann ausschließlich npx @iobroker/create-adapter@latest (oder adapter-creator.iobroker.in). Kein KI-generiertes Gerüst, keine kopierten package-Dateien.
+Nur bei NEU: AdapterRequests beanspruchen, dann ausschließlich npx @iobroker/create-adapter@latest (oder adapter-creator.iobroker.in / iobroker.dev/create-adapter). Kein KI-generiertes Gerüst, keine kopierten package-Dateien.
 
 jsonConfig, gültige Roles, adapter.setTimeout, vollständiges unload, englisches README, Adapter Check, dann Latest. Bei Widerspruch gilt das live ioBroker.repositories README.
 ```

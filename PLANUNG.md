@@ -11,7 +11,7 @@ PRs/Issues an `ioBroker/*`, `AdapterRequests`, `dev-portal`, `create-adapter` od
 ## Leitlinie (von Anfang an)
 
 1. **KI / Prompt:** Regeln dort, wo viele starten → Skills + `SKILL-KURZ.md` (Ergänzung zum [AI-Guide](https://github.com/Jey-Cee/iobroker-ai-developer-guide), kein Ersatz).
-2. **Creator:** Wer über `npx @iobroker/create-adapter` / [adapter-creator.iobroker.in](https://adapter-creator.iobroker.in/) startet, soll **Spuren im Repo** und **Regeln im Projekt** haben — nicht nur einen externen Forentext.
+2. **Creator:** Wer über `npx @iobroker/create-adapter`, [adapter-creator.iobroker.in](https://adapter-creator.iobroker.in/) oder [iobroker.dev/create-adapter](https://www.iobroker.dev/create-adapter) (Portal zeitweise instabil) startet, soll **Spuren im Repo** und **Regeln im Projekt** haben — nicht nur einen externen Forentext.
 3. **Prüfung:** Regelkonformität **automatisierbar** (Checker/Tests), nicht nur „lies die Doku“.
 4. **Latest:** Transparenz beim Antrag (gesucht? [AdapterRequests](https://github.com/ioBroker/AdapterRequests/issues)? kein blindes Parallel-Projekt) → Template-Entwürfe unter `github/`.
 
@@ -23,7 +23,7 @@ Model-Anbieter (OpenAI/Anthropic) = **zusätzlich**; Alltagshebel: Portal, Creat
 
 | Baustein | Stand in diesem Repo | Noch offen / Zielort |
 |----------|----------------------|----------------------|
-| KI-Skill lang (DE/EN) | vorhanden; inkl. `sources-dist.json`; Creator nur adapter-creator.iobroker.in | `iobroker.dev/create-adapter` nicht verlinken (kaputt/unzuverlässig) |
+| KI-Skill lang (DE/EN) | vorhanden; inkl. `sources-dist.json`; beide Creator-URLs + Hinweis Portal | — |
 | [SKILL-KURZ.md](SKILL-KURZ.md) | vorhanden | — |
 | GitHub-Template-Entwürfe | unter `github/` | Merge durch Maintainer in AdapterRequests / ioBroker.repositories |
 | Creator: Suche vor Gerüst | Idee (README) | **create-adapter** / dev-portal: Datenquellen, UX, Pflichtfragen |

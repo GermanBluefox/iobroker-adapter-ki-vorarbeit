@@ -152,7 +152,7 @@ body:
         ### If you will develop this yourself
 
         1. Comment on **this** issue that you started work (assignment by maintainers often follows; it is not a gate).
-        2. Scaffold **only** with the Adapter Creator: https://adapter-creator.iobroker.in/ or `npx @iobroker/create-adapter@latest`
+        2. Scaffold **only** with the Adapter Creator: https://adapter-creator.iobroker.in/ or https://www.iobroker.dev/create-adapter (portal can be flaky) or `npx @iobroker/create-adapter@latest`
         3. Follow https://github.com/Jey-Cee/iobroker-ai-developer-guide if you use AI.
         4. Before latest: Adapter Check https://www.iobroker.dev/adapter-check and https://adapter-check.iobroker.in/
         5. Apply via https://www.iobroker.dev/ (Manage → ADD TO LATEST) or a PR to ioBroker.repositories — link **this** issue there.

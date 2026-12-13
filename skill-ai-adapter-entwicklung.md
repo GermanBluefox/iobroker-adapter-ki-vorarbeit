@@ -5,7 +5,7 @@ Diesen Text als Systemprompt, Copilot-Instruction, AGENTS.md, Custom-GPT oder Pr
 **Live-Regeln gewinnen.** Widerspricht dieser Skill den Portalen, gilt die aktuelle Seite.
 
 - Developer Portal (Start): https://www.iobroker.dev/
-- Adapter Creator (Web): https://adapter-creator.iobroker.in/ (laut Docs; `www.iobroker.dev/create-adapter` derzeit nicht zuverlässig)
+- Adapter Creator (Web): https://adapter-creator.iobroker.in/ (Docs) · https://www.iobroker.dev/create-adapter (Portal — kann zeitweise hängen; dann andere URL oder `npx`)
 - Adapter Check (Portal, Login): https://www.iobroker.dev/adapter-check
 - Adapter Check (öffentlicher Helfer): https://adapter-check.iobroker.in/
 - Repo-Anforderungen + Coding-Practices: https://github.com/ioBroker/ioBroker.repositories/blob/master/README.md
@@ -88,7 +88,7 @@ Starters-Telegram (Portal): https://t.me/+gsX-e8k4mLtmZjZk
 npx @iobroker/create-adapter@latest
 ```
 
-oder Web: https://adapter-creator.iobroker.in/  
+oder Web: https://adapter-creator.iobroker.in/ bzw. https://www.iobroker.dev/create-adapter (Portal nicht immer erreichbar)  
 CLI: https://github.com/ioBroker/create-adapter  
 Template: https://github.com/ioBroker/ioBroker.template
 
@@ -220,7 +220,7 @@ An der Live-Startseite spiegeln; Bezeichnungen wie im Portal.
 | Telegram (Development Starters) | Portal; Invite https://t.me/+gsX-e8k4mLtmZjZk |
 | Telegram (Development EN/DE) | Links auf dem Portal |
 | Discord | Link auf dem Portal |
-| Adapter Creator | https://adapter-creator.iobroker.in/ (Portal-Pfad `/create-adapter` ggf. kaputt — nicht verlinken) |
+| Adapter Creator | https://adapter-creator.iobroker.in/ · https://www.iobroker.dev/create-adapter (Portal instabil möglich) |
 | Adapter Check | https://www.iobroker.dev/adapter-check |
 | Weblate | https://weblate.iobroker.net/ |
 | Type Detector | Portal-Tool (Login) + https://github.com/ioBroker/ioBroker.type-detector |
@@ -234,7 +234,7 @@ Du hilfst bei einem ioBroker-Adapter. Folge https://github.com/Jey-Cee/iobroker-
 und https://www.iobroker.dev/ . Bevor du Adapter-Dateien schreibst: Adapterliste, npm, GitHub
 ioBroker.*, AdapterRequests und Forum durchsuchen. Lieber vorhandenen Adapter nutzen oder erweitern.
 Wenn wirklich neu: erst AdapterRequests-Issue anlegen/beanspruchen, Gerüst nur mit
-npx @iobroker/create-adapter@latest (oder https://adapter-creator.iobroker.in/ ). jsonConfig, gültige Roles,
+npx @iobroker/create-adapter@latest (oder Web-Creator oben). jsonConfig, gültige Roles,
 adapter.setTimeout, unload/Compact Mode, englisches README, Adapter Check, dann Latest über
 iobroker.dev. Keine package-Dateien von anderen Adaptern kopieren. Live-README von
 ioBroker.repositories hat Vorrang.

@@ -24,7 +24,7 @@ _(If this only lists an adapter that already lived elsewhere and is not a new pr
 
 - [ ] The adapter is published to NPM?
 - [ ] `iobroker` org / `bluefox` invited as npm owner (`npm owner add bluefox iobroker.<name>`)?
-- [ ] Scaffolded with [Adapter Creator](https://adapter-creator.iobroker.in/) / `npx @iobroker/create-adapter@latest` (not copied from another adapter or an installed instance)?
+- [ ] Scaffolded with Adapter Creator ([adapter-creator.iobroker.in](https://adapter-creator.iobroker.in/) or [iobroker.dev](https://www.iobroker.dev/create-adapter)) / `npx @iobroker/create-adapter@latest` (not copied from another adapter or an installed instance)?
 - [ ] Developer Best practices are known and considered (see https://github.com/ioBroker/ioBroker.repositories#development-and-coding-best-practices)
 - [ ] All requirements to bring a new adapter into Latest repository are fulfilled (see https://github.com/ioBroker/ioBroker.repositories#requirements-for-adapter-to-get-added-to-the-latest-repository)
 - [ ] Self-review against [REVIEW_CHECKLIST.md](https://github.com/ioBroker/ioBroker.repositories/blob/master/REVIEW_CHECKLIST.md) and the Review Checklist on https://www.iobroker.dev/
