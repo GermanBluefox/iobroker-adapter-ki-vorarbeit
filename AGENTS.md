@@ -59,7 +59,7 @@ Danach erst Geräte-Logik, Tests, README — keine zweite Projektstruktur erfind
 |--------|-----|
 | Basis | `@iobroker/adapter-core`, `async`/`await`, keine Callbacks |
 | Admin | **admin3** = `admin/jsonConfig.json` (+ i18n); Pflicht bei **neuen** Adaptern laut [repositories-README](https://github.com/ioBroker/ioBroker.repositories/blob/master/README.md). **Keine** neue `index_m.html` / Materialize |
-| i18n | `admin/i18n/<lang>/translations.json`; neue Texte mindestens **en + de**; kein `words.js` |
+| i18n | `admin/i18n/<lang>.json`; neue Texte mindestens **en + de**; kein `words.js` |
 | Objekte | `device` / `channel` / `folder` → `state` auf letzter Ebene; **alle** Eltern anlegen; IDs `A-Za-z0-9-_` |
 | Rollen | Gültige [State Roles](https://www.iobroker.com/docs/dev/stateroles.md) — nicht überall `role: "state"` |
 | Timer | `this.setTimeout` / `this.setInterval`; in **`onUnload`** alles räumen (**Compact Mode** testen) |
