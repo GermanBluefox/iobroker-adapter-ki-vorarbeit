@@ -83,7 +83,7 @@ Scripts/Deps/`package.json`-Scripts am **bestehenden Repo** ausrichten; Mocha-`t
 
 - GitHub Actions (Paket + Integration) **grün** vor Veröffentlichung  
 - ESLint: `@iobroker/eslint-config` (bei Community-Volladaptern: `community-adapter-eslint.mdc`)  
-- Release: `@alcalzone/release-script`, Changelog `### **WORK IN PROGRESS**`, `common.news` nur für Versionen auf npm  
+- Release: `@alcalzone/release-script`, Changelog `### **WORK IN PROGRESS**`, `common.news` nur für Versionen auf npm — **nur der Mensch** startet das Release-Skript (KI nicht, kein Dry-Run)  
 - Eigene Releases: `@iobroker/testing` ≥ **6.3.4**, ggf. `@iobroker/legacy-testing` **4.0.7**  
 - Adapter Check: https://www.iobroker.dev/adapter-check · https://adapter-check.iobroker.in/ · `npx @iobroker/repochecker <repo>`  
 - npm: `npm owner add bluefox iobroker.<name>`  

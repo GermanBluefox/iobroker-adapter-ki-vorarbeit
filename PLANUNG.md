@@ -47,6 +47,8 @@ Model-Anbieter (OpenAI/Anthropic) = **zusätzlich**; Alltagshebel: Portal, Creat
 | #15 crunchip | AGENTS im Planungs-Repo (Vorschlag) | [AGENTS.md](AGENTS.md) ✓ |
 | #17 Jey Cee | „Regelwerk“ für Creator **und** direkte KI | [REGELWERK.md](REGELWERK.md) |
 | #18 Shadowhunter23 | PR an **bestehende** Adapter, nicht nur Neu | [pr-bestehende-adapter.md](pr-bestehende-adapter.md) |
+| #20–#22 | WIP-Changelog, Fork-CI, Issues; ticaki: Release/Git-Regeln | pr-bestehende-adapter.md ✓ |
+| #21 ticaki | Ausführliche Maintainer-AGENTS vs. Kurz-PR-Doku | nur allgemeine Punkte im Repo; Rest als Vorbild |
 
 - **Hinweise allein** (Forum, isolierter Guide) greifen oft nicht — Einstieg ist der Chat.
 - **Primärer Hebel:** Regeln **mit** dem Creator ins Repo legen (`AGENTS.md` / `CLAUDE.md`).
