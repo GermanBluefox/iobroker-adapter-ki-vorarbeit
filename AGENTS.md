@@ -70,7 +70,7 @@ Danach erst Geräte-Logik, Tests, README — keine zweite Projektstruktur erfind
 | Config-Namen | Eigener Server: `port`, `bind` / `v6bind`; **Ziel-IP:** `ip`, nicht `bind` |
 | Dateien | Eigene Dateien über ioBroker-Dateispeicher, nicht `/opt/iobroker` selbst bauen |
 | README/Logs | README **englisch**; Logs englisch; keine `npm install`-Install-Anleitung im README |
-| TypeScript | Strikte Typen, kein unnötiges `any`; JS mit JSDoc |
+| TypeScript | Strikte Typen, kein unnötiges `any`; JS mit JSDoc. Benutze @iobroker/eslint-config |
 | Fehler | `try`/`catch`, `this.log.error`/`warn` mit **kurzem Kontext** |
 | Diff | **Minimal** — funktionierenden Bestand außerhalb der Aufgabe nicht umschreiben |
 | Kommentare im Code | **Deutsch**, beginnerfreundlich (Warum, nicht nur Was) |
