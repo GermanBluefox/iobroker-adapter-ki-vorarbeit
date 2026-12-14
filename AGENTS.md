@@ -7,9 +7,8 @@
 
 ## Wann du diese Datei meinst
 
-- Neuer Adapter oder großes Feature in `ioBroker.*`
-- Arbeit am Entwurf [iobroker-adapter-ki-vorarbeit](https://github.com/crunchip77/iobroker-adapter-ki-vorarbeit) (Skills/Templates)
-- **Nicht** für fremde Community-PRs ohne Nutzer-Ja: zusätzlich `community-adapter-vor-pr.mdc` + `VOR-PR-CHECKLISTE.md`
+- **Neuer** Adapter (eigenes Repo nach Creator) oder Arbeit an diesem Planungs-Repo
+- **Pull Request an ein bestehendes** Adapter-Repo (Feature/Bug) → [pr-bestehende-adapter.md](pr-bestehende-adapter.md) und [REGELWERK.md](REGELWERK.md)
 
 ---
 
@@ -35,6 +34,8 @@ Empfehlung: NUTZEN | MITMACHEN | NEU — weil:
 Nur bei **NEU:** AdapterRequests — vorhandenes Issue **kommentieren** („ich entwickle“, später Repo-Link) oder **neues** Issue anlegen. Maintainer-Zuweisung ist **kein** Pflicht-Stopp vor dem Creator (Antrag auf Latest erst wenn Adapter auf npm ist).
 
 Parallelen Adapter zu bestehender Lösung: einmal warnen (Duplikat-Verwirrung); heute **kein** Auto-Ablehnen bei Latest — trotzdem ohne Nutzer-Bestätigung nicht scaffolden.
+
+**Empfehlung MITMACHEN:** im **vorhandenen** Repo weiterarbeiten — Details für PRs: [pr-bestehende-adapter.md](pr-bestehende-adapter.md). **Nur bei NEU:** mit §1 (Creator) weitermachen.
 
 ---
 
@@ -87,7 +88,7 @@ Scripts/Deps/`package.json`-Scripts am **bestehenden Repo** ausrichten; Mocha-`t
 - Adapter Check: https://www.iobroker.dev/adapter-check · https://adapter-check.iobroker.in/ · `npx @iobroker/repochecker <repo>`  
 - npm: `npm owner add bluefox iobroker.<name>`  
 - Latest: iobroker.dev → Manage → **ADD TO LATEST** (oder PR `ioBroker.repositories`)  
-- **Fremde** Community-Adapter: kein Versionsbump/News/PR ohne Nutzer-Ja; keine Push/Forum ohne Absprache
+- **Fremde** Community-Adapter: keine Maintainer-PRs ohne deren üblichen Weg (Fork, kleines Thema, kein Version-Bump ohne Absprache) — siehe [pr-bestehende-adapter.md](pr-bestehende-adapter.md)
 
 ---
 
@@ -103,6 +104,8 @@ Scripts/Deps/`package.json`-Scripts am **bestehenden Repo** ausrichten; Mocha-`t
 
 | Was | Wo |
 |-----|-----|
+| Übersicht Pfade | [REGELWERK.md](REGELWERK.md) |
+| PR bestehendes Repo | [pr-bestehende-adapter.md](pr-bestehende-adapter.md) |
 | Öffentlicher Skill-Kurztext | `SKILL-KURZ.md` in diesem Ordner (GitHub-Repo) |
 | Ausführlich DE/EN | `skill-ai-adapter-entwicklung.md` / `skill-ai-adapter-development.md` |
 | Chat-Starter (lokal) | `iobroker-dev/.cursor/prompts.md` am Entwicklungs-PC |

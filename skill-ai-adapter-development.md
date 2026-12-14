@@ -2,7 +2,7 @@
 
 Use this text as a system prompt, Copilot instruction, AGENTS.md, custom GPT, or project instruction. It is **not** tied to one editor or vendor.
 
-**In this repository (not chat-only):** [AGENTS.md](AGENTS.md) — compact instructions for assistants/IDEs that read a project `AGENTS.md` (or `CLAUDE.md`, depending on the tool). One-page copy-paste: [SKILL-KURZ.md](SKILL-KURZ.md).
+**In this repository (not chat-only):** [REGELWERK.md](REGELWERK.md) · [AGENTS.md](AGENTS.md) (new adapter) · [pr-bestehende-adapter.md](pr-bestehende-adapter.md) (PR). Copy-paste: [SKILL-KURZ.md](SKILL-KURZ.md).
 
 **Live rules win.** If this skill disagrees with the portals below, follow the live page.
 
@@ -59,7 +59,7 @@ Search result
 
 **USE** — tell the user how to install from Admin. Stop generating a new adapter.
 
-**CONTRIBUTE / extend** — open or describe issues/PRs on the **existing** repo. Offer to implement the missing feature there. Do not start a parallel adapter.
+**CONTRIBUTE / extend** — open or describe issues/PRs on the **existing** repo. Offer to implement the missing feature there. Do not start a parallel adapter. PR workflow: [pr-bestehende-adapter.md](pr-bestehende-adapter.md) in the planning repo (German).
 
 **NEW** — only if search found no usable adapter **and** extending one is not realistic (dead API, different protocol, abandoned with no license path, etc.). Then go to Step 2.
 
@@ -95,6 +95,8 @@ CLI package: https://github.com/ioBroker/create-adapter
 Fallback template: https://github.com/ioBroker/ioBroker.template
 
 Requirements commonly stated: Node.js ≥ 18, npm ≥ 9; path **without spaces**.
+
+**Creator reality:** prefer `npx @iobroker/create-adapter@latest`. Web UI and templates may need follow-up work; [create-adapter](https://github.com/ioBroker/create-adapter) maintenance is a known topic — still no AI-generated scaffold instead.
 
 After the creator finishes, you may implement **device logic, parsing, tests, README wording**. You still must not invent a second project structure.
 

@@ -2,7 +2,7 @@
 
 **Planungs-Anlaufstelle** und Entwurfssammlung. Keine offizielle ioBroker-Policy.
 
-Ziel: Nutzer und KI **erreichen, bevor** Code und der Antrag auf die offizielle Adapterliste entstehen — damit nicht der zwölfte Adapter für dasselbe Gerät gebaut wird.
+Ziel: Nutzer und KI **erreichen, bevor** unnötig neuer Code oder blinde PRs entstehen — damit nicht der zwölfte Adapter für dasselbe Gerät gebaut wird und Mitarbeit am **bestehenden** Repo sinnvoll bleibt.
 
 **Offizielle Regeln:** [iobroker.dev](https://www.iobroker.dev/) · [ioBroker.repositories](https://github.com/ioBroker/ioBroker.repositories/blob/master/README.md) · [AI Developer Guide](https://github.com/Jey-Cee/iobroker-ai-developer-guide)
 
@@ -14,7 +14,9 @@ Ziel: Nutzer und KI **erreichen, bevor** Code und der Antrag auf die offizielle 
 
 | Wer | Datei |
 |-----|--------|
-| Agent-Anweisung im Repo | **[AGENTS.md](AGENTS.md)** |
+| Übersicht NUTZEN / MITMACHEN / NEU | **[REGELWERK.md](REGELWERK.md)** |
+| Agent-Anweisung (neuer Adapter) | **[AGENTS.md](AGENTS.md)** |
+| PR am bestehenden Adapter-Repo | **[pr-bestehende-adapter.md](pr-bestehende-adapter.md)** |
 | KI-Prompt (eine Seite) | **[SKILL-KURZ.md](SKILL-KURZ.md)** |
 | Vollständiger Skill | [skill-ai-adapter-entwicklung.md](skill-ai-adapter-entwicklung.md) (DE) · [skill-ai-adapter-development.md](skill-ai-adapter-development.md) (EN) |
 
@@ -37,7 +39,9 @@ Einbau in offizielle Repos liegt bei den Verantwortlichen, nicht an diesem Planu
 
 | Datei | Wozu |
 |-------|------|
+| [REGELWERK.md](REGELWERK.md) | Welche Datei für welchen Weg |
 | [AGENTS.md](AGENTS.md) | Agent-Anweisung (Suche → Creator → Code → Latest) |
+| [pr-bestehende-adapter.md](pr-bestehende-adapter.md) | PR/Fork am bestehenden Adapter-Repo |
 | [SKILL-KURZ.md](SKILL-KURZ.md) | Eine Seite zum Kopieren in die KI |
 | [skill-ai-adapter-entwicklung.md](skill-ai-adapter-entwicklung.md) | Skill, Deutsch |
 | [skill-ai-adapter-development.md](skill-ai-adapter-development.md) | Skill, Englisch |

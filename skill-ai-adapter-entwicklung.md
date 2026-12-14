@@ -2,7 +2,7 @@
 
 Diesen Text als Systemprompt, Copilot-Instruction, AGENTS.md, Custom-GPT oder Projektanweisung verwenden. **Nicht** an einen Editor oder Hersteller gebunden.
 
-**Im Repository (nicht nur Chat):** [AGENTS.md](AGENTS.md) — kompakte Anweisung für Assistenten/IDEs, die eine Projekt-`AGENTS.md` auswerten (`CLAUDE.md` o. Ä. je nach Tool). Ein Seite zum Kopieren: [SKILL-KURZ.md](SKILL-KURZ.md).
+**Im Repository (nicht nur Chat):** [REGELWERK.md](REGELWERK.md) · [AGENTS.md](AGENTS.md) (neuer Adapter) · [pr-bestehende-adapter.md](pr-bestehende-adapter.md) (PR). Kopieren: [SKILL-KURZ.md](SKILL-KURZ.md).
 
 **Live-Regeln gewinnen.** Widerspricht dieser Skill den Portalen, gilt die aktuelle Seite.
 
@@ -59,7 +59,7 @@ Suchergebnis
 
 **NUTZEN** — Installation aus dem Admin erklären. Keinen neuen Adapter erzeugen.
 
-**MITMACHEN / erweitern** — Issues/PRs am **bestehenden** Repo. Fehlende Funktion dort bauen. Keinen Parallel-Adapter.
+**MITMACHEN / erweitern** — Issues/PRs am **bestehenden** Repo. Fehlende Funktion dort bauen. Keinen Parallel-Adapter. PR-Ablauf (Lint, Maintainer, kein Version-Bump ohne Absprache): [pr-bestehende-adapter.md](pr-bestehende-adapter.md) in diesem Planungs-Repo.
 
 **NEU** — nur wenn kein brauchbarer Adapter da ist **und** Erweiterung unrealistisch ist (tote API, anderes Protokoll, aufgegeben ohne Lizenzweg, …). Dann Schritt 2.
 
@@ -95,6 +95,8 @@ CLI: https://github.com/ioBroker/create-adapter
 Template: https://github.com/ioBroker/ioBroker.template
 
 Üblich: Node.js ≥ 18, npm ≥ 9; Pfad **ohne Leerzeichen**.
+
+**Creator-Realität:** `npx @iobroker/create-adapter@latest` bevorzugen. Web-UI und Vorlagen können Nacharbeit brauchen; Issues/PRs im [create-adapter](https://github.com/ioBroker/create-adapter)-Repo sind bekannt — trotzdem kein KI-Gerüst als Ersatz.
 
 Danach darf die KI **Geräte-Logik, Parser, Tests, README-Text** schreiben — keine zweite Projektstruktur erfinden.
 

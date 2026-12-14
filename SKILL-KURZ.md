@@ -9,7 +9,7 @@ Ausführlich: [skill-ai-adapter-entwicklung.md](skill-ai-adapter-entwicklung.md)
 ## Regel
 
 **Kein neues Adapter-Projekt**, bis gesucht wurde und feststeht: **nutzen | mitmachen | wirklich neu**.  
-Fork eines **bestehenden** Adapters zum Mithelfen ist erwünscht.
+Fork eines **bestehenden** Adapters zum Mithelfen ist erwünscht — PR-Ablauf: [pr-bestehende-adapter.md](pr-bestehende-adapter.md) · Übersicht: [REGELWERK.md](REGELWERK.md).
 
 ---
 

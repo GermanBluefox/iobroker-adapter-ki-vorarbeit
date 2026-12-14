@@ -30,15 +30,27 @@ Model-Anbieter (OpenAI/Anthropic) = **zusätzlich**; Alltagshebel: Portal, Creat
 | Creator: **AGENTS.md** / **CLAUDE.md** im Output | **[AGENTS.md](AGENTS.md)** in diesem Repo (Vorlage); Forum #86080 | **create-adapter:** eine **zentrale, gepflegte** Variante (SPOF), nicht jeder klaut sich Regeln zusammen; siehe auch [Copilot-Instructions-Vorlage](https://github.com/DrozmotiX/ioBroker-Copilot-Instructions) |
 | Repochecker / Regel-Tests im Projekt | Skill: manuell + CI; `npx @iobroker/repochecker` | **create-adapter oder Adapter-Template:** Repochecker in `npm test` / CI **optional**, mit abschaltbaren Checks (z. B. noch kein GitHub-Remote, keine Actions, kein jsdelivr) — damit die KI lokal iterieren kann; Ausgaben sind für Auto-Fix nutzbar (OliverIO) |
 | Latest-PR: AdapterRequests + „kein Duplikat“ | Entwurf `github/PULL_REQUEST_TEMPLATE-latest-repo.md` | offizielles Template; **kein** automatisches Ablehnen von Duplikaten heute |
-| Liste „Adapter suchen Mitstreiter“ | — | optional: Verweis auf [community-adapters/info](https://github.com/iobroker-community-adapters/info) |
+| PR an bestehende Adapter | [pr-bestehende-adapter.md](pr-bestehende-adapter.md) | Input aus Forum/Praxis (z. B. #18) |
+| Regelwerk-Übersicht (Schichten) | [REGELWERK.md](REGELWERK.md) | — |
+| Liste „Adapter suchen Mitstreiter“ | Verweis in PR-Doku | [community-adapters/info](https://github.com/iobroker-community-adapters/info) |
 
 ---
 
-## Aus dem Forum verankert (Dez 2025)
+## Aus dem Forum verankert ([#86080](https://forum.iobroker.net/topic/86080/bevor-die-ki-einen-adapter-baut))
+
+| Beitrag | Kernaussage | Im Repo |
+|---------|-------------|---------|
+| #4–6 OliverIO / Mopper | AGENTS im Creator, Repochecker im Test (abschaltbar) | [AGENTS.md](AGENTS.md) als Vorlage; Repochecker nur in Skills/PLANUNG |
+| #9 Bluefox | `sources-dist.json`, Creator-URLs | Skills ✓ |
+| #11 Bluefox | AGENTS in `create-adapter` templates/, PR will angeschaut | [REGELWERK.md](REGELWERK.md); offiziell create-adapter |
+| #12–13 mcm1957 | Creator/Template-Nacharbeit, Pflege | Skills: `npx` bevorzugen, ehrlicher Hinweis |
+| #15 crunchip | AGENTS im Planungs-Repo (Vorschlag) | [AGENTS.md](AGENTS.md) ✓ |
+| #17 Jey Cee | „Regelwerk“ für Creator **und** direkte KI | [REGELWERK.md](REGELWERK.md) |
+| #18 Shadowhunter23 | PR an **bestehende** Adapter, nicht nur Neu | [pr-bestehende-adapter.md](pr-bestehende-adapter.md) |
 
 - **Hinweise allein** (Forum, isolierter Guide) greifen oft nicht — Einstieg ist der Chat.
 - **Primärer Hebel:** Regeln **mit** dem Creator ins Repo legen (`AGENTS.md` / `CLAUDE.md`).
-- **Sekundär:** Tests/Checker, mit denen die KI (und Menschen) sehen, ob es passt — bestehende Schema-/Package-Tests ausbauen, Repochecker feingranular einbinden.
+- **Sekundär:** Tests/Checker, mit denen die KI (und Menschen) sehen, ob es passt — Repochecker feingranular einbinden (Entwurf).
 - **Dieses Repo:** Texte und Template-**Entwürfe**; Umsetzung in `ioBroker/create-adapter`, Portal, offizielle Templates.
 
 ---

@@ -13,6 +13,8 @@ Diese Dateien sind **Vorschläge**. Sie ersetzen keine Live-Doku. Bei Widerspruc
 |-------|----------------------|
 | `skill-ai-adapter-development.md` | Systemprompt / Copilot / AGENTS.md / Custom-GPT (englisch) |
 | `skill-ai-adapter-entwicklung.md` | dasselbe auf Deutsch (Forum, Telegram, Guide) |
+| `REGELWERK.md` | Navigation NUTZEN / MITMACHEN / NEU und Schichten |
+| `pr-bestehende-adapter.md` | PR an bestehendes Adapter-Repo (Forum #18) |
 | `github/ISSUE_TEMPLATE-adapter_requests.yml` | Ersatz oder Merge in `ioBroker/AdapterRequests` `.github/ISSUE_TEMPLATE/adapter_requests.yml` |
 | `github/PULL_REQUEST_TEMPLATE-latest-repo.md` | Ersatz oder Merge in `ioBroker/ioBroker.repositories` `.github/PULL_REQUEST_TEMPLATE/latest-repo.md` |
 | `github/PULL_REQUEST_TEMPLATE-stable-repo.md` | optional, kleiner Nachzug für Stable |
