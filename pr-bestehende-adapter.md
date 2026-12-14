@@ -12,7 +12,8 @@ Jedes Projekt ist anders. **Bevor** die KI loslegt:
 
 - Gibt es `AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING.md` oder Hinweise in der README?
 - Welche Scripts gibt es? (`npm run lint`, `npm test`, `npm run release` …)
-- Offene Issues / Diskussion mit Maintainer sinnvoll?
+- Offene **und geschlossene** Issues zum Thema (ältere Anfragen → im PR verlinken)
+- Diskussion mit Maintainer sinnvoll, wenn unklar?
 
 Wenn das Repo nichts vorschreibt: unten die **Minimal-Regeln** und [DrozmotiX/ioBroker-Copilot-Instructions](https://github.com/DrozmotiX/ioBroker-Copilot-Instructions) als Orientierung — **kein** Ersatz für Maintainer-Wünsche.
 
@@ -27,7 +28,8 @@ Wenn das Repo nichts vorschreibt: unten die **Minimal-Regeln** und [DrozmotiX/io
 | Tests | Im Repo vorhandene Tests **grün** lassen; sinnvolle Tests nur wenn das Projekt das so macht |
 | Lint | `npm run lint` (o. Ä.), wenn im Repo vorgesehen |
 | Sprache | Commit-/PR-Beschreibung oft Englisch; Code-Kommentare wie im bestehenden Repo |
-| Releases | **Kein** eigenständiges Version-Bump, **kein** `common.news`, **kein** Changelog-Eintrag für fremde Maintainer-Repos — nur wenn Maintainer/Projekt das ausdrücklich so will |
+| Changelog (ioBroker-Adapter) | README: unter `## Changelog` eine Zeile bei **`### **WORK IN PROGRESS**`** (englisch), wenn die Änderung changelog-relevant ist — **Standard** bei Repos mit `@alcalzone/release-script`, sofern das Ziel-Repo nichts anderes sagt |
+| Release-Metadaten | **Kein** `common.version`-Bump und **keine** `common.news` in `io-package.json` im PR — Version und News setzt das **Release-Skript** des Maintainers |
 
 ---
 
@@ -36,7 +38,8 @@ Wenn das Repo nichts vorschreibt: unten die **Minimal-Regeln** und [DrozmotiX/io
 Häufige Erwartung bei [iobroker-community-adapters](https://github.com/iobroker-community-adapters):
 
 - PR **klein** und reviewbar; README nur anfassen, wenn nötig
-- Abhängigkeiten nicht „nebenbei“ modernisieren, unless Maintainer will es
+- Abhängigkeiten nicht „nebenbei“ modernisieren, es sei denn der Maintainer will es
+- Feature-/Bugfix-PR: README-**WORK IN PROGRESS** wie oben; **nicht** selbst versionieren
 - Kein Push direkt auf `master` ohne Absprache — Fork + PR
 - Maintainerliste / Hilfe gesucht: [community-adapters/info](https://github.com/iobroker-community-adapters/info)
 
@@ -46,7 +49,8 @@ Die [REVIEW_CHECKLIST](https://github.com/ioBroker/ioBroker.repositories/blob/ma
 
 ## 4. Vor dem Absenden des PR
 
-- [ ] CI des Repos (GitHub Actions) verstanden — lokal oder im PR grün
+- [ ] **Lokal:** `npm run lint` / `npm test` (o. Ä.) — bei Fork-PRs laufen GitHub Actions oft **erst nach Freigabe** durch den Maintainer; vorher lokal mit Node.js/npm (inkl. Integrationstest, wenn das Repo das vorsieht)
+- [ ] CI des Repos verstanden — im PR nach Freigabe grün werden lassen
 - [ ] PR-Text: **was**, **warum**, wie getestet
 - [ ] Keine Secrets, keine `.env`, keine Tokens im Diff
 - [ ] Bei Breaking Change: im PR klar sagen (Maintainer entscheidet Release)
@@ -67,4 +71,4 @@ Die [REVIEW_CHECKLIST](https://github.com/ioBroker/ioBroker.repositories/blob/ma
 
 ## Mitarbeit an diesem Text
 
-Abläufe aus der Praxis (z. B. aus dem [Forum-Thread](https://forum.iobroker.net/topic/86080/bevor-die-ki-einen-adapter-baut)) gern als Issue oder PR an [iobroker-adapter-ki-vorarbeit](https://github.com/crunchip77/iobroker-adapter-ki-vorarbeit) — Entwurf, keine offizielle Policy.
+Danke an [Forum #20](https://forum.iobroker.net/topic/86080/bevor-die-ki-einen-adapter-baut/20) (Changelog-WIP, Fork-CI, geschlossene Issues). Weitere Abläufe gern als Issue oder PR an [iobroker-adapter-ki-vorarbeit](https://github.com/crunchip77/iobroker-adapter-ki-vorarbeit) — Entwurf, keine offizielle Policy.
