@@ -2,6 +2,8 @@
 
 **Werkzeugneutral.** Gilt, wenn die Suche auf **MITMACHEN** hinausläuft: du arbeitest im **gleichen** GitHub-Repo weiter (Fork, Branch, PR) — Feature, Bugfix, Doku, Tests. **Kein** neues `ioBroker.*` von null.
 
+Gehört **nicht** in [create-adapter](https://github.com/ioBroker/create-adapter) / Creator-`AGENTS.md` — der Creator startet nur **neue** Projekte, keine PR-Workflows an fremde Repos.
+
 Übersicht aller Pfade: [REGELWERK.md](REGELWERK.md). Neuer Adapter von Grund auf: [AGENTS.md](AGENTS.md).
 
 ---

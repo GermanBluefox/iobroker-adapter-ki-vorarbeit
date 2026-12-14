@@ -29,7 +29,7 @@
 
 **Ziel (Forum / Maintainer):** eine **gepflegte** Variante direkt im [create-adapter](https://github.com/ioBroker/create-adapter)-Output. Dieses Planungs-Repo kann **Input** liefern; maßgeblich wird die konsolidierte Fassung beim Core.
 
-**PR an fremde/bestehende Adapter** ([pr-bestehende-adapter.md](pr-bestehende-adapter.md)) steht **bewusst separat** — der example-Entwurf zielt auf **neue** Projekte aus dem Creator (derzeit v. a. TypeScriptReact). Ob und wie PR-Mithelfen dort mit rein soll, ist offen (siehe Forum).
+**PR an fremde/bestehende Adapter** ([pr-bestehende-adapter.md](pr-bestehende-adapter.md)) bleibt **separat**: [create-adapter](https://github.com/ioBroker/create-adapter) erzeugt nur **neue** Adapter-Repos — nicht Forks, Issues oder PRs an bestehende Projekte. Die offizielle Creator-[AGENTS.md](https://github.com/ioBroker/ioBroker.example/blob/master/TypeScriptReact/AGENTS.md) (Entwurf) gehört dazu; PR-Mithelfen eher Skills, [DrozmotiX Copilot-Instructions](https://github.com/DrozmotiX/ioBroker-Copilot-Instructions) oder repo-eigene Dateien.
 
 ---
 

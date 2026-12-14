@@ -30,7 +30,7 @@ Model-Anbieter (OpenAI/Anthropic) = **zusätzlich**; Alltagshebel: Portal, Creat
 | Creator: **AGENTS.md** im Output | **[AGENTS.md](AGENTS.md)** hier + Input für Core | **In Arbeit (Core):** [ioBroker.example/TypeScriptReact/AGENTS.md](https://github.com/ioBroker/ioBroker.example/blob/master/TypeScriptReact/AGENTS.md) → create-adapter; Entwurf, gemeinsam schärfen (#24) |
 | Repochecker / Regel-Tests im Projekt | Skill: manuell + CI; `npx @iobroker/repochecker` | **create-adapter oder Adapter-Template:** Repochecker in `npm test` / CI **optional**, mit abschaltbaren Checks (z. B. noch kein GitHub-Remote, keine Actions, kein jsdelivr) — damit die KI lokal iterieren kann; Ausgaben sind für Auto-Fix nutzbar (OliverIO) |
 | Latest-PR: AdapterRequests + „kein Duplikat“ | Entwurf `github/PULL_REQUEST_TEMPLATE-latest-repo.md` | offizielles Template; **kein** automatisches Ablehnen von Duplikaten heute |
-| PR an bestehende Adapter | [pr-bestehende-adapter.md](pr-bestehende-adapter.md) | Getrennt vom Creator-AGENTS; offen: mit einarbeiten oder parallel pflegen (#18, #20–#23) |
+| PR an bestehende Adapter | [pr-bestehende-adapter.md](pr-bestehende-adapter.md) | **Nicht** Aufgabe von create-adapter — bewusst separat (#18, #20–#23) |
 | Regelwerk-Übersicht (Schichten) | [REGELWERK.md](REGELWERK.md) | — |
 | Liste „Adapter suchen Mitstreiter“ | Verweis in PR-Doku | [community-adapters/info](https://github.com/iobroker-community-adapters/info) |
 
