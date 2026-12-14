@@ -28,7 +28,7 @@ Wenn das Repo nichts vorschreibt: unten die **Minimal-Regeln** und [DrozmotiX/io
 | Tests | Im Repo vorhandene Tests **grün** lassen; sinnvolle Tests nur wenn das Projekt das so macht |
 | Lint | `npm run lint` (o. Ä.), wenn im Repo vorgesehen |
 | Sprache | Commit-/PR-Beschreibung oft Englisch; Code-Kommentare wie im bestehenden Repo |
-| Changelog (ioBroker-Adapter) | README: unter `## Changelog` eine Zeile bei **`### **WORK IN PROGRESS**`** (englisch), wenn die Änderung changelog-relevant ist — **Standard** bei Repos mit `@alcalzone/release-script`, sofern das Ziel-Repo nichts anderes sagt |
+| Changelog (ioBroker-Adapter) | README: unter `## Changelog` eine Zeile unter `### **WORK IN PROGRESS**` (englisch), wenn die Änderung changelog-relevant ist — **Standard** bei Repos mit `@alcalzone/release-script`, sofern das Ziel-Repo nichts anderes sagt |
 | Release-Metadaten | **Kein** `common.version`-Bump und **keine** `common.news` in `io-package.json` im PR — Version und News setzt das **Release-Skript** des Maintainers |
 
 ---
