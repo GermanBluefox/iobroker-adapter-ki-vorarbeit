@@ -25,8 +25,11 @@
 | Agent im Projekt | [AGENTS.md](AGENTS.md) | Tools, die `AGENTS.md` / `CLAUDE.md` im Repo lesen — Schwerpunkt **neuer** Adapter |
 | PR am bestehenden Repo | [pr-bestehende-adapter.md](pr-bestehende-adapter.md) | Fremdes oder eigenes **bestehendes** Adapter-Repo, Pull Request |
 | Offiziell | Portal, Guide, repositories-README | Maßgeblich für Aufnahme und Review |
+| Creator-Entwurf (Core) | [ioBroker.example TypeScriptReact/AGENTS.md](https://github.com/ioBroker/ioBroker.example/blob/master/TypeScriptReact/AGENTS.md) | Liefert künftig mit überarbeitetem create-adapter — **Entwurf**, Forum [#24](https://forum.iobroker.net/topic/86080/bevor-die-ki-einen-adapter-baut/24) |
 
-**Ziel (Forum / Maintainer):** eine **gepflegte** Variante davon direkt im [create-adapter](https://github.com/ioBroker/create-adapter)-Output — nicht jeder baut sich Regeln zusammen.
+**Ziel (Forum / Maintainer):** eine **gepflegte** Variante direkt im [create-adapter](https://github.com/ioBroker/create-adapter)-Output. Dieses Planungs-Repo kann **Input** liefern; maßgeblich wird die konsolidierte Fassung beim Core.
+
+**PR an fremde/bestehende Adapter** ([pr-bestehende-adapter.md](pr-bestehende-adapter.md)) steht **bewusst separat** — der example-Entwurf zielt auf **neue** Projekte aus dem Creator (derzeit v. a. TypeScriptReact). Ob und wie PR-Mithelfen dort mit rein soll, ist offen (siehe Forum).
 
 ---
 

@@ -4,7 +4,8 @@
 
 Ziel: Nutzer und KI **erreichen, bevor** unnötig neuer Code oder blinde PRs entstehen — damit nicht der zwölfte Adapter für dasselbe Gerät gebaut wird und Mitarbeit am **bestehenden** Repo sinnvoll bleibt.
 
-**Offizielle Regeln:** [iobroker.dev](https://www.iobroker.dev/) · [ioBroker.repositories](https://github.com/ioBroker/ioBroker.repositories/blob/master/README.md) · [AI Developer Guide](https://github.com/Jey-Cee/iobroker-ai-developer-guide)
+**Offizielle Regeln:** [iobroker.dev](https://www.iobroker.dev/) · [ioBroker.repositories](https://github.com/ioBroker/ioBroker.repositories/blob/master/README.md) · [AI Developer Guide](https://github.com/Jey-Cee/iobroker-ai-developer-guide)  
+**Creator-AGENTS (Entwurf, Core):** [ioBroker.example TypeScriptReact/AGENTS.md](https://github.com/ioBroker/ioBroker.example/blob/master/TypeScriptReact/AGENTS.md)
 
 **Wie hier weiterarbeiten:** [PLANUNG.md](PLANUNG.md)
 

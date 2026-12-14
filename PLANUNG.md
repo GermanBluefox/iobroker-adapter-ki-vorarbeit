@@ -27,10 +27,10 @@ Model-Anbieter (OpenAI/Anthropic) = **zusätzlich**; Alltagshebel: Portal, Creat
 | [SKILL-KURZ.md](SKILL-KURZ.md) | vorhanden | — |
 | GitHub-Template-Entwürfe | unter `github/` | Merge durch Maintainer in AdapterRequests / ioBroker.repositories |
 | Creator: Suche vor Gerüst | Idee (README) | **create-adapter** / dev-portal: Datenquellen, UX, Pflichtfragen |
-| Creator: **AGENTS.md** / **CLAUDE.md** im Output | **[AGENTS.md](AGENTS.md)** in diesem Repo (Vorlage); Forum #86080 | **create-adapter:** eine **zentrale, gepflegte** Variante (SPOF), nicht jeder klaut sich Regeln zusammen; siehe auch [Copilot-Instructions-Vorlage](https://github.com/DrozmotiX/ioBroker-Copilot-Instructions) |
+| Creator: **AGENTS.md** im Output | **[AGENTS.md](AGENTS.md)** hier + Input für Core | **In Arbeit (Core):** [ioBroker.example/TypeScriptReact/AGENTS.md](https://github.com/ioBroker/ioBroker.example/blob/master/TypeScriptReact/AGENTS.md) → create-adapter; Entwurf, gemeinsam schärfen (#24) |
 | Repochecker / Regel-Tests im Projekt | Skill: manuell + CI; `npx @iobroker/repochecker` | **create-adapter oder Adapter-Template:** Repochecker in `npm test` / CI **optional**, mit abschaltbaren Checks (z. B. noch kein GitHub-Remote, keine Actions, kein jsdelivr) — damit die KI lokal iterieren kann; Ausgaben sind für Auto-Fix nutzbar (OliverIO) |
 | Latest-PR: AdapterRequests + „kein Duplikat“ | Entwurf `github/PULL_REQUEST_TEMPLATE-latest-repo.md` | offizielles Template; **kein** automatisches Ablehnen von Duplikaten heute |
-| PR an bestehende Adapter | [pr-bestehende-adapter.md](pr-bestehende-adapter.md) | Input aus Forum/Praxis (z. B. #18) |
+| PR an bestehende Adapter | [pr-bestehende-adapter.md](pr-bestehende-adapter.md) | Getrennt vom Creator-AGENTS; offen: mit einarbeiten oder parallel pflegen (#18, #20–#23) |
 | Regelwerk-Übersicht (Schichten) | [REGELWERK.md](REGELWERK.md) | — |
 | Liste „Adapter suchen Mitstreiter“ | Verweis in PR-Doku | [community-adapters/info](https://github.com/iobroker-community-adapters/info) |
 
@@ -49,6 +49,7 @@ Model-Anbieter (OpenAI/Anthropic) = **zusätzlich**; Alltagshebel: Portal, Creat
 | #18 Shadowhunter23 | PR an **bestehende** Adapter, nicht nur Neu | [pr-bestehende-adapter.md](pr-bestehende-adapter.md) |
 | #20–#22 | WIP-Changelog, Fork-CI, Issues; ticaki: Release/Git-Regeln | pr-bestehende-adapter.md ✓ |
 | #21 ticaki | Ausführliche Maintainer-AGENTS vs. Kurz-PR-Doku | nur allgemeine Punkte im Repo; Rest als Vorbild |
+| #24 Bluefox | create-adapter überarbeitet; example-AGENTS als Entwurf, SPOF später Core | Verlinkt in [REGELWERK.md](REGELWERK.md); Planungs-Repo als möglicher Input |
 
 - **Hinweise allein** (Forum, isolierter Guide) greifen oft nicht — Einstieg ist der Chat.
 - **Primärer Hebel:** Regeln **mit** dem Creator ins Repo legen (`AGENTS.md` / `CLAUDE.md`).
